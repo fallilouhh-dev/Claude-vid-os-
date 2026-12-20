@@ -271,5 +271,16 @@
     "latest": null,
     "revisions": {},
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "9a876205-7af5-4b33-a0b1-7352240c439d",
+      "completedAt": 1797793739152,
+      "output": "/home/user/Claude-vid-os-/episodes/ghost-army/renders/ghost-army.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }
