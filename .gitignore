@@ -1,0 +1,3 @@
+episodes/*/renders/*.log
+episodes/*/assets/audio/premix.wav
+episodes/*/snaps/
