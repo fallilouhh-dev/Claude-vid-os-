@@ -279,5 +279,18 @@
     "latest": null,
     "revisions": {},
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "1685c062-cfd9-4d39-984b-d5395762e291",
+      "completedAt": 1798347915754,
+      "output": "/home/user/Claude-vid-os-/episodes/titanic/renders/titanic.mp4",
+      "status": "completed",
+      "revision": "551a05a0-034b-4282-ac64-baa11a6d8bf6"
+    },
+    "retainedRevisions": [
+      "551a05a0-034b-4282-ac64-baa11a6d8bf6"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
