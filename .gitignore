@@ -7,3 +7,4 @@ episodes/*/renders/work-*/
 episodes/*/renders/.*hf-transaction*/
 episodes/*/tools/__pycache__/
 episodes/*/renders/weinsberg.mp4
+episodes/*/.hyperframes/
