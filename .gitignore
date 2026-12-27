@@ -2,3 +2,7 @@ episodes/*/renders/*.log
 episodes/*/assets/audio/premix.wav
 episodes/*/snaps/
 episodes/*/renders/ghost-army.mp4
+episodes/*/renders/titanic.mp4
+episodes/*/renders/work-*/
+episodes/*/renders/.*hf-transaction*/
+episodes/*/tools/__pycache__/
