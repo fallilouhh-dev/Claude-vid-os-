@@ -1,0 +1,7 @@
+{
+  "account": "Spence",
+  "language": "en-GB",
+  "language_name": "UK English",
+  "voice": { "provider": "ElevenLabs", "name": "Micky London - Authentic British Narrator", "voice_id": "Yex236tJMytMYoUWKVSJ", "model": "eleven_v4" },
+  "spelling": "British (colour, realise, lorry, car park, tonne/ton as historically used)"
+}
