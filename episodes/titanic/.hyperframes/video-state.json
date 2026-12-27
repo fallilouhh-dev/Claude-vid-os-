@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "1db294fa-a8d6-4c7b-a006-a89ab474d5b3",
-  "currentRevision": null,
+  "currentRevision": "551a05a0-034b-4282-ac64-baa11a6d8bf6",
   "pendingChanges": false,
   "files": {
     "assets/audio/raw/bang.mp3": {
@@ -231,9 +231,45 @@
     "vo/vo_raw.wav": {
       "hash": "450105dfef1726fd7c10feedde21d1e3394e23257532524960bc6e56d7484cdc",
       "content": "/root/.cache/hyperframes/history/1db294fa-a8d6-4c7b-a006-a89ab474d5b3/blobs/45/450105dfef1726fd7c10feedde21d1e3394e23257532524960bc6e56d7484cdc"
+    },
+    "cover/thumb_9x16.png": {
+      "hash": "57f95d0878a2c82e679e13c63ce36f52d65a213653cbd5b46a3ed52191f5d066",
+      "content": "/root/.cache/hyperframes/history/1db294fa-a8d6-4c7b-a006-a89ab474d5b3/blobs/57/57f95d0878a2c82e679e13c63ce36f52d65a213653cbd5b46a3ed52191f5d066"
+    },
+    "cover/thumb_3x4.png": {
+      "hash": "3c4bfe0f99d5c3dabd03ee826bc7be449fe29c1e67193d4da2c1d27ba77f5cb8",
+      "content": "/root/.cache/hyperframes/history/1db294fa-a8d6-4c7b-a006-a89ab474d5b3/blobs/3c/3c4bfe0f99d5c3dabd03ee826bc7be449fe29c1e67193d4da2c1d27ba77f5cb8"
+    },
+    "publication.txt": {
+      "hash": "b7ef19f64aaa7ea0d93c55d16155ea10f984f37248d85adfe03e2b793f62cee1",
+      "content": "/root/.cache/hyperframes/history/1db294fa-a8d6-4c7b-a006-a89ab474d5b3/blobs/b7/b7ef19f64aaa7ea0d93c55d16155ea10f984f37248d85adfe03e2b793f62cee1"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "551a05a0-034b-4282-ac64-baa11a6d8bf6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798345382278,
+      "endedAt": 1798345382428,
+      "files": {
+        "cover/thumb_3x4.png": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/1db294fa-a8d6-4c7b-a006-a89ab474d5b3/blobs/3c/3c4bfe0f99d5c3dabd03ee826bc7be449fe29c1e67193d4da2c1d27ba77f5cb8"
+        },
+        "cover/thumb_9x16.png": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/1db294fa-a8d6-4c7b-a006-a89ab474d5b3/blobs/57/57f95d0878a2c82e679e13c63ce36f52d65a213653cbd5b46a3ed52191f5d066"
+        },
+        "publication.txt": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/1db294fa-a8d6-4c7b-a006-a89ab474d5b3/blobs/b7/b7ef19f64aaa7ea0d93c55d16155ea10f984f37248d85adfe03e2b793f62cee1"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
